@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactez EMJY GROUP pour parler de votre projet.">
+  <title>EMJY GROUP - Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+</head>
+<body>
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="accueil.html" class="nav__logo">
+        <img src="assets/logo.png" alt="EMJY GROUP" class="nav__logo-img">
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="accueil.html" class="nav__link">Accueil</a></li>
+        <li><a href="a-propos.html" class="nav__link">A propos</a></li>
+        <li><a href="services.html" class="nav__link">Services</a></li>
+        <li><a href="contact.html" class="nav__link nav__link--cta nav__link--active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" style="min-height: 62vh;">
+      <div class="hero__bg"></div>
+      <div class="container hero__content">
+        <div class="hero__text">
+          <p class="hero__eyebrow">Contact</p>
+          <h1 class="hero__title">Voici nos coordonnees</h1>
+          <p class="hero__description">
+            Vous pouvez nous ecrire, nous appeler ou nous retrouver sur les reseaux sociaux.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="mailto:emjygroup@gmail.com">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              Envoyer un email
+            </a>
+
+            <!-- Écrivez-nous (WhatsApp) -->
+            <div class="dropdown-container">
+              <button class="btn btn--outline" id="writeUsBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+                Écrivez-nous
+              </button>
+              <div class="dropdown-menu" id="whatsappDropdown">
+                <div class="dropdown-menu__title">Choisissez un numéro :</div>
+                <a href="https://wa.me/2250150197628" target="_blank" rel="noopener noreferrer" class="dropdown-menu__link dropdown-menu__link--whatsapp">
+                  <svg class="icon-brand" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.333 4.993L2 22l5.13-1.347a9.945 9.945 0 0 0 4.88 1.277h.005c5.505 0 9.989-4.478 9.99-9.985A9.97 9.97 0 0 0 12.012 2zm5.836 14.199c-.247.697-1.428 1.269-1.961 1.325-.482.05-1.077.073-1.753-.143a14.3 14.3 0 0 1-4.301-2.455 15.753 15.753 0 0 1-3.167-3.224c-.792-.996-1.209-1.954-1.209-2.924 0-1.112.579-1.66.786-1.879.176-.187.46-.279.74-.279.09 0 .172.005.247.009.22.01.329.023.473.37.18.435.618 1.504.672 1.614.054.11.09.238.018.384-.072.146-.108.238-.216.365-.108.128-.22.285-.315.385-.108.11-.22.228-.095.44.125.212.557.918 1.196 1.488.823.731 1.517.958 1.733 1.066.216.108.342.09.47.054.127-.146.549-.638.697-.853.11-.164.24-.137.388-.082.148.055.938.44 1.099.522.161.082.268.123.308.192.04.068.04.398-.207 1.096z"/>
+                  </svg>
+                  <span><strong>MTN</strong> : 01 50 19 76 28</span>
+                </a>
+                <a href="https://wa.me/2250140420754" target="_blank" rel="noopener noreferrer" class="dropdown-menu__link dropdown-menu__link--whatsapp">
+                  <svg class="icon-brand" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.333 4.993L2 22l5.13-1.347a9.945 9.945 0 0 0 4.88 1.277h.005c5.505 0 9.989-4.478 9.99-9.985A9.97 9.97 0 0 0 12.012 2zm5.836 14.199c-.247.697-1.428 1.269-1.961 1.325-.482.05-1.077.073-1.753-.143a14.3 14.3 0 0 1-4.301-2.455 15.753 15.753 0 0 1-3.167-3.224c-.792-.996-1.209-1.954-1.209-2.924 0-1.112.579-1.66.786-1.879.176-.187.46-.279.74-.279.09 0 .172.005.247.009.22.01.329.023.473.37.18.435.618 1.504.672 1.614.054.11.09.238.018.384-.072.146-.108.238-.216.365-.108.128-.22.285-.315.385-.108.11-.22.228-.095.44.125.212.557.918 1.196 1.488.823.731 1.517.958 1.733 1.066.216.108.342.09.47.054.127-.146.549-.638.697-.853.11-.164.24-.137.388-.082.148.055.938.44 1.099.522.161.082.268.123.308.192.04.068.04.398-.207 1.096z"/>
+                  </svg>
+                  <span><strong>Celtis</strong> : 01 40 42 07 54</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Nos réseaux sociaux -->
+            <div class="dropdown-container">
+              <button class="btn btn--outline" id="socialsBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M14.31 8l5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16L3.95 6.06M14.31 16H2.83M16.62 12l-5.74 9.94"></path>
+                </svg>
+                Réseaux sociaux
+              </button>
+              <div class="dropdown-menu" id="socialsDropdown">
+                <div class="dropdown-menu__title">Rejoignez-nous :</div>
+                <a href="https://www.instagram.com/emjygroup/" target="_blank" rel="noopener noreferrer" class="dropdown-menu__link dropdown-menu__link--instagram">
+                  <svg class="icon-brand" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+                  </svg>
+                  <span><strong>Instagram</strong> : @emjygroup</span>
+                </a>
+                <a href="https://www.facebook.com/emjygroup" target="_blank" rel="noopener noreferrer" class="dropdown-menu__link dropdown-menu__link--facebook">
+                  <svg class="icon-brand" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                  </svg>
+                  <span><strong>Facebook</strong> : emjygroup</span>
+                </a>
+                <a href="https://www.tiktok.com/@emjygroup" target="_blank" rel="noopener noreferrer" class="dropdown-menu__link dropdown-menu__link--tiktok">
+                  <svg class="icon-brand" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.02 1.59 4.23.94 1.18 2.22 2.05 3.63 2.58v3.9c-1.5-.16-2.94-.72-4.17-1.57-.69-.48-1.29-1.09-1.74-1.8v8.68c-.04 2.1-.8 4.15-2.18 5.67-1.55 1.7-3.8 2.76-6.07 2.91-2.43.15-4.89-.66-6.61-2.38-1.78-1.77-2.61-4.32-2.22-6.81.4-2.52 2.08-4.75 4.45-5.69 1.34-.53 2.81-.66 4.22-.38V11.2c-1.07-.31-2.25-.13-3.17.53-.9.65-1.4 1.74-1.34 2.86.06 1.31.84 2.5 1.99 3.08 1.14.58 2.55.45 3.56-.34.8-.62 1.25-1.61 1.25-2.62V.02z"/>
+                  </svg>
+                  <span><strong>TikTok</strong> : @emjygroup</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__logo-wrap">
+            <img src="assets/logo.png" alt="Logo EMJY GROUP" class="hero__logo">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="contact-card reveal">
+          <h2 class="contact-card__title">EMJY Group</h2>
+          <p class="contact-card__subtitle">Axe des idees qui menent au succes</p>
+
+          <div class="contact-list">
+            <div class="contact-list__row">
+              <span class="contact-list__label">Email</span>
+              <a class="contact-list__value" href="mailto:emjygroup@gmail.com">emjygroup@gmail.com</a>
+            </div>
+
+            <div class="contact-list__row">
+              <span class="contact-list__label">Instagram</span>
+              <a class="contact-list__value" href="https://www.instagram.com/emjygroup/" target="_blank" rel="noopener noreferrer">@emjygroup</a>
+            </div>
+
+            <div class="contact-list__row">
+              <span class="contact-list__label">Facebook</span>
+              <a class="contact-list__value" href="https://www.facebook.com/emjygroup" target="_blank" rel="noopener noreferrer">emjygroup</a>
+            </div>
+
+            <div class="contact-list__row">
+              <span class="contact-list__label">TikTok</span>
+              <a class="contact-list__value" href="https://www.tiktok.com/@emjygroup" target="_blank" rel="noopener noreferrer">@emjygroup</a>
+            </div>
+
+            <div class="contact-list__row">
+              <span class="contact-list__label">MTN</span>
+              <a class="contact-list__value" href="tel:+2250150197628">01 50 19 76 28</a>
+            </div>
+
+            <div class="contact-list__row">
+              <span class="contact-list__label">Celtis</span>
+              <a class="contact-list__value" href="tel:+2250140420754">01 40 42 07 54</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__bottom container">
+      <p>&copy; 2026 EMJY GROUP. Tous droits reserves.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
